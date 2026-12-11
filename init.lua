@@ -1,4 +1,4 @@
-require("plugins")
+require("config.lazy")
 require("remaps")
 
 vim.cmd.colorscheme "gruvbox"
@@ -21,8 +21,8 @@ set.shiftwidth = 4
 set.relativenumber = true
 set.number = true
 
-vim.api.nvim_create_autocmd("VimEnter", {
-  callback = function()
-    vim.cmd("NoNeckPain")
-  end,
-})
+-- vim.api.nvim_create_autocmd("VimEnter", {
+--   callback = function()
+--     vim.cmd("NoNeckPain")
+--   end,
+-- })
